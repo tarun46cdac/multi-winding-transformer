@@ -93,7 +93,4 @@ Physical arrangement of the proposed multi-winding transformer setup:
 3. IEEE PESGRE 2020 – *Dynamical Analysis of an Autotransformer*  
 4. IJRASET 2018 – *Automatic Voltage Control using OLTC*  
 
----
 
-### 🧾 License
-This project is released under the **MIT License** – feel free to use, modify, and distribute with attribution.
